@@ -1,0 +1,1 @@
+# Take a year as input .check if it is a leap year. A year is a leap year if it is divided by 4, but not by  100 unless it is  divisible by 400.
