@@ -1,0 +1,26 @@
+Break: break immediately stops the loop and exits it, even if the condition is still  true or there are items left in the sequence.
+
+ex:
+num =1
+while num <=10:
+if num == 5:
+break:  # stops the loop when  num reach s 5
+print(num)
+num +=1
+#output:-  1,2,3,4
+
+#break in a for loop
+for i in rang3 (1,11)
+if  i ==6:
+break
+print (i)
+#output: 1,2,3,4,5
+
+
+
+
+
+
+Continue:-
+
+Continue skips the rest of the
